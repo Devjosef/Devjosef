@@ -7,10 +7,7 @@
 <p align="center">
   <a href="https://josefr.dev">josefr.dev</a> ·
   <a href="https://josefr.dev/projects/">Projects</a> ·
-  <a href="https://josefr.dev/projects/fi/">Fondinsyn</a> ·
-</p>
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Devjosef&style=flat-square&color=blue" alt="Profile view counter"/>
+  <a href="https://devjosef.github.io/Fondinsyn/">Fondinsyn Demo</a>
 </p>
 
 <p align="center">
