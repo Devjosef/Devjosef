@@ -17,7 +17,7 @@
   <img src="sirius-logo-animated.svg" alt="Sirius AI Integration Logo" width="200"/>
 </p>
 
-### 🧑‍💻 About Me
+###  About Me
 
 - Backend and data engineer building, testing, and operating software across data pipelines, risk and simulation tools, inspectable AI workflows, and developer/network utilities.
 - Working with Python, C++, TypeScript, PostgreSQL, `dbt`, FastAPI, Docker, and modern web interfaces.
@@ -26,14 +26,14 @@
 
 ---
 
-### 📌 Highlights Across Projects
+### Highlights Across Projects
 
 - **Fondinsyn (Data &amp; Analytics):** Pipeline and web explorer ingesting quarterly Swedish fund-holding archives from Finansinspektionen (`2,979,488` rows across `32` quarters, `2018Q4`–`2026Q3`), transforming models in PostgreSQL with `dbt`, and serving search and quarter comparisons via FastAPI, Jinja2, and HTMX ([Repo](https://github.com/Devjosef/Fondinsyn) · [Case Study](https://josefr.dev/projects/fi/)).
 - **Broader Portfolio (`josefr.dev/projects/`):** Monte Carlo housing-cost simulation in Python, C++17 market-microstructure and queue-entropy experiments, local/inspectable AI pipelines, and CLI/diagnostic utilities built in Python and TypeScript.
 
 ---
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 #### Frontend
 <p align="center">
