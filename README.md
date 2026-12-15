@@ -22,12 +22,13 @@
 
 | Project | What it is |
 | --- | --- |
-| [**Fondinsyn**](https://github.com/Devjosef/Fondinsyn) ([case study](https://josefr.dev/projects/fi/) · [overview](https://devjosef.github.io/Fondinsyn/)) | Auditable pipeline and explorer for Finansinspektionen's quarterly fund-holdings data: Python, PostgreSQL, dbt, Airflow, FastAPI, HTMX. Ingests `2,979,488` rows across `32` quarters (`2018Q4`–`2026Q3`); walkthrough video in Swedish. |
+| [**Fondinsyn**](https://github.com/Devjosef/Fondinsyn) ([case study](https://josefr.dev/projects/fi/) · [overview](https://devjosef.github.io/Fondinsyn/)) | Auditable pipeline and explorer for Finansinspektionen's quarterly fund-holdings data: Python, PostgreSQL, dbt, Airflow, FastAPI, HTMX (`2.98M` rows across `32` quarters). |
 | [**Köpblick**](https://github.com/Devjosef/kopblick) ([live app](https://kopblick.onrender.com) · [case study](https://josefr.dev/projects/kopblick/)) | Monte Carlo housing-cost risk calculator for Swedish bostadsrätt buyers: C++17 core, FastAPI and zero-PII telemetry. |
-| [**Shannon Entropy Market Analysis**](https://github.com/Devjosef/Shannon-Entropy) ([case study](https://josefr.dev/projects/shannon-entropy/)) | Exploratory C++17 and Python pipeline measuring rolling base-2 Shannon entropy of discrete price-move states (`HOLD`, `BUY`, `SELL`) against realized volatility and permutation controls on `BTCUSDT`, `ETHUSDT` and `SOLUSDT`. |
-| [**NMPL Core**](https://github.com/Devjosef/NMPL-core) ([case study](https://josefr.dev/projects/nmpl/)) | Open-source packet-loss diagnostics: adaptive baselines and `mtr` path analysis that separates real loss from ICMP rate limiting. |
-| [**Vibe-Guard**](https://github.com/Devjosef/vibe-guard) ([docs](https://devjosef.github.io/vibe-guard/)) | CLI scanner for secrets, insecure configuration and common vulnerabilities, with SARIF output. Available on npm and Homebrew. |
-| [**Raglemetry**](https://github.com/Devjosef/Raglemetry) ([case study](https://josefr.dev/projects/raglemetry/)) | Local-first incident-diagnosis RAG system that checks every citation against retrieved context; built for local/on-demand runs rather than public hosting. |
+| [**Queue Entropy Analysis**](https://github.com/Devjosef/Queue) ([case study](https://josefr.dev/projects/queue/)) | Concurrent C++17 pipeline with dual-mutex queue (`90%` backpressure), adaptive sliding windows (`50`–`500`), TSan/ASan verification and optional live Binance polling. |
+| [**Shannon Entropy Market Analysis**](https://github.com/Devjosef/Shannon-Entropy) ([case study](https://josefr.dev/projects/shannon-entropy/)) | C++17 and Python pipeline measuring rolling base-2 action entropy (`HOLD`, `BUY`, `SELL`) against realized volatility and permutation controls on `BTCUSDT`, `ETHUSDT` and `SOLUSDT`. |
+| [**NMPL Core**](https://github.com/Devjosef/NMPL-core) ([case study](https://josefr.dev/projects/nmpl/)) | Open-source packet-loss diagnostics: adaptive baselines and `mtr` path analysis separating real loss from ICMP rate limiting. |
+| [**Vibe-Guard**](https://github.com/Devjosef/vibe-guard) ([docs](https://devjosef.github.io/vibe-guard/)) | CLI scanner for secrets, insecure configuration and vulnerabilities with SARIF output; available on npm and Homebrew. |
+| [**Raglemetry**](https://github.com/Devjosef/Raglemetry) ([case study](https://josefr.dev/projects/raglemetry/)) | Local-first incident-diagnosis RAG system checking every citation against retrieved context; built for local runs rather than public hosting. |
 
 ### Tech stack
 
