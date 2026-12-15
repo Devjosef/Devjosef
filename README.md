@@ -7,7 +7,7 @@
   <a href="https://josefr.dev">josefr.dev</a> ·
   <a href="https://josefr.dev/projects/">Projects</a> ·
   <a href="https://josefr.dev/posts/">Engineering notes</a> ·
-  <a href="https://linkedin.com/in/josef-royem">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/josef-r%C3%B6yem-a491213b2/">LinkedIn</a>
 </p>
 
 ### About
