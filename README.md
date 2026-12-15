@@ -14,6 +14,7 @@
 
 - Backend engineer working across data pipelines, risk and simulation tools, inspectable AI workflows and network diagnostics.
 - Strongest in Python (FastAPI), TypeScript/Node.js, SQL (PostgreSQL, SQLite) and C++17, with a networking background (CCNA).
+- Answer troubleshooting and environment/tooling questions in public discussions (such as `nvm-sh` and Gradle).
 - Focused on deterministic behavior, tests, and being explicit about what a system does not do. Every project below documents its limits.
 - Open to hybrid or on-site backend roles in the Öresund region (Malmö / Copenhagen).
 
